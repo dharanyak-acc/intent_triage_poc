@@ -1,0 +1,17 @@
+[project]
+name = "triage-poc"
+version = "0.1.0"
+description = "A simple Python project to extract text from image and clasiify it based on intent"
+authors = [
+    { name="John Doe", email="john@example.com" }
+]
+dependencies = [
+    "requests",
+    "pytesseract",
+    "gradio",
+    "openai",
+    "load_dotenv"
+]
+
+[tool.black]
+line-length = 88
