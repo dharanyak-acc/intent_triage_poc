@@ -1,0 +1,8 @@
+tesseract
+pytesseract
+gradio
+openai
+load_dotenv
+qdrant-client
+pillow
+PyPDF2

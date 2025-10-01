@@ -1,1 +1,1 @@
-# intent_triage_poc
+# intent_triage_poc with embedding the categories and LLM

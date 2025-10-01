@@ -10,7 +10,8 @@ dependencies = [
     "pytesseract",
     "gradio",
     "openai",
-    "load_dotenv"
+    "load_dotenv",
+    "qdrant-client"
 ]
 
 [tool.black]

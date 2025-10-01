@@ -1,3 +1,9 @@
 ignore/
+assets/
+src/__pycache__/
+.gradio/
+temp_batch/
 .env
 extract_classify_text_ui.ipynb
+create_intents.ipynb
+extract_classify_text_ui_intent.ipynb
